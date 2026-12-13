@@ -659,6 +659,13 @@ h1, h2, h3, h4 { font-weight: 700; }
 .area:hover h3 { color: var(--accent); }
 .area p { color: var(--ink-2); max-width: 44ch; font-size: var(--step--1); }
 
+@media (min-width: 60rem) {
+  .areas--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .areas--3 .area { padding-inline: var(--space-m); border-inline-start: 1px solid var(--line); }
+  .areas--3 .area:first-child { padding-inline-start: 0; border-inline-start: 0; }
+  .areas--3 .area:last-child { padding-inline-end: 0; }
+}
+
 .chips { display: flex; flex-wrap: wrap; gap: var(--space-2xs); }
 .chip { border: 1px solid var(--line-strong); border-radius: var(--radius-pill); padding: 0.45rem 0.9rem; font-size: var(--step--2); color: var(--ink-2); }
 
@@ -769,7 +776,7 @@ section[id] { scroll-margin-block-start: 5.5rem; }
         </div>
         <p class="muted measure">خطوط العمل الثلاثة كما هي منشورة عن الشركة.</p>
       </div>
-      <div class="areas" data-stagger="80"><article class="area" data-tilt data-reveal><span class="area__n">01</span><h3>الطاقة</h3><p>تنفيذ مشاريع الطاقة ومتطلباتها بما يتوافق مع رؤية المملكة 2030، مع توسّع في الطاقة المتجددة والنووية.</p></article><article class="area" data-tilt data-reveal><span class="area__n">02</span><h3>البنية التحتية</h3><p>شراكات مع جهات القطاع العام في مشاريع البنية التحتية داخل المملكة.</p></article><article class="area" data-tilt data-reveal><span class="area__n">03</span><h3>المباني</h3><p>خدمات إنشاء متكاملة للمباني، بأربعة عقود من العمل كمقاول عام.</p></article></div>
+      <div class="areas areas--3" data-stagger="80"><article class="area" data-tilt data-reveal><span class="area__n">01</span><h3>الطاقة</h3><p>تنفيذ مشاريع الطاقة ومتطلباتها بما يتوافق مع رؤية المملكة 2030، مع توسّع في الطاقة المتجددة والنووية.</p></article><article class="area" data-tilt data-reveal><span class="area__n">02</span><h3>البنية التحتية</h3><p>شراكات مع جهات القطاع العام في مشاريع البنية التحتية داخل المملكة.</p></article><article class="area" data-tilt data-reveal><span class="area__n">03</span><h3>المباني</h3><p>خدمات إنشاء متكاملة للمباني، بأربعة عقود من العمل كمقاول عام.</p></article></div>
       <div class="chips" data-reveal><span class="chip">مقاول EPC</span><span class="chip">مشاريع صناعية</span><span class="chip">مشاريع حكومية</span><span class="chip">أعمال كهروميكانيكية</span></div>
     </div>
   </section>
@@ -1529,4 +1536,4 @@ section[id] { scroll-margin-block-start: 5.5rem; }
 })();
 </script>
 </body>
-               </html>
+   </html>
